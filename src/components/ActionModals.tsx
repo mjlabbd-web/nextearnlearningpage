@@ -239,30 +239,54 @@ export function ActionModals({
           )}
 
           {modal === 'support' && (
-            <form onSubmit={handleSupportSubmit} className="space-y-3">
-              {supportSent ? (
-                <div className="rounded-2xl bg-emerald-500/15 border border-emerald-400/30 p-4 text-center text-sm text-[#1ee37c] font-medium">
-                  {t.modals.supportSent}
-                </div>
-              ) : (
-                <>
-                  <textarea
-                    rows={3}
-                    value={supportText}
-                    onChange={(e) => setSupportText(e.target.value)}
-                    placeholder={t.modals.supportPlaceholder}
-                    className="w-full rounded-2xl bg-[#042416] border border-emerald-500/25 p-3 text-sm text-white placeholder:text-emerald-100/45 focus:outline-none focus:border-[#1ee37c]"
-                  />
-                  <button
-                    type="submit"
-                    className="cta-emerald-pill flex w-full items-center justify-center gap-2 rounded-full py-2.5 text-sm font-bold text-white cursor-pointer"
-                  >
-                    <Send className="h-4 w-4" />
-                    <span>{t.modals.supportSend}</span>
-                  </button>
-                </>
-              )}
-            </form>
+            <div className="space-y-3">
+              <div className="flex items-center justify-between gap-2 rounded-2xl bg-[#042416] border border-emerald-500/25 px-3.5 py-2.5">
+                <span className="text-xs sm:text-sm font-medium text-emerald-100/90 truncate">
+                  @nextearnsupport24_7hours
+                </span>
+                <button
+                  type="button"
+                  onClick={() => handleCopy('https://t.me/nextearnsupport24_7hours')}
+                  className="inline-flex shrink-0 items-center gap-1 rounded-full bg-emerald-500/15 border border-emerald-400/30 px-3 py-1 text-xs font-semibold text-[#1ee37c] cursor-pointer"
+                >
+                  {copied ? <Check className="h-3.5 w-3.5" /> : <Copy className="h-3.5 w-3.5" />}
+                  <span>{copied ? t.modals.copied : t.modals.copyHandle}</span>
+                </button>
+              </div>
+              <a
+                href="https://t.me/nextearnsupport24_7hours"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="cta-emerald-pill flex w-full items-center justify-center gap-2 rounded-full py-2.5 text-sm font-bold text-white"
+              >
+                <span>{t.modals.openAction}</span>
+                <ExternalLink className="h-4 w-4" />
+              </a>
+              <form onSubmit={handleSupportSubmit} className="space-y-3 pt-1">
+                {supportSent ? (
+                  <div className="rounded-2xl bg-emerald-500/15 border border-emerald-400/30 p-4 text-center text-sm text-[#1ee37c] font-medium">
+                    {t.modals.supportSent}
+                  </div>
+                ) : (
+                  <>
+                    <textarea
+                      rows={3}
+                      value={supportText}
+                      onChange={(e) => setSupportText(e.target.value)}
+                      placeholder={t.modals.supportPlaceholder}
+                      className="w-full rounded-2xl bg-[#042416] border border-emerald-500/25 p-3 text-sm text-white placeholder:text-emerald-100/45 focus:outline-none focus:border-[#1ee37c]"
+                    />
+                    <button
+                      type="submit"
+                      className="flex w-full items-center justify-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-950/70 py-2.5 text-sm font-semibold text-white hover:bg-emerald-900/70 cursor-pointer"
+                    >
+                      <Send className="h-4 w-4" />
+                      <span>{t.modals.supportSend}</span>
+                    </button>
+                  </>
+                )}
+              </form>
+            </div>
           )}
 
           {(modal === 'telegram' || modal === 'youtube') && (
@@ -270,16 +294,16 @@ export function ActionModals({
               <div className="flex items-center justify-between gap-2 rounded-2xl bg-[#042416] border border-emerald-500/25 px-3.5 py-2.5">
                 <span className="text-xs sm:text-sm font-medium text-emerald-100/90 truncate">
                   {modal === 'telegram'
-                    ? 'https://t.me/nextearn_official'
-                    : 'https://t.me/nextearn_channel'}
+                    ? 'https://t.me/+yzQsUnEiVFsyNWJl'
+                    : 'https://t.me/nextearn_official_channel'}
                 </span>
                 <button
                   type="button"
                   onClick={() =>
                     handleCopy(
                       modal === 'telegram'
-                        ? 'https://t.me/nextearn_official'
-                        : 'https://t.me/nextearn_channel',
+                        ? 'https://t.me/+yzQsUnEiVFsyNWJl'
+                        : 'https://t.me/nextearn_official_channel',
                     )
                   }
                   className="inline-flex shrink-0 items-center gap-1 rounded-full bg-emerald-500/15 border border-emerald-400/30 px-3 py-1 text-xs font-semibold text-[#1ee37c] cursor-pointer"
@@ -291,8 +315,8 @@ export function ActionModals({
               <a
                 href={
                   modal === 'telegram'
-                    ? 'https://t.me/nextearn_official'
-                    : 'https://t.me/nextearn_channel'
+                    ? 'https://t.me/+yzQsUnEiVFsyNWJl'
+                    : 'https://t.me/nextearn_official_channel'
                 }
                 target="_blank"
                 rel="noopener noreferrer"

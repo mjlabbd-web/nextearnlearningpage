@@ -9,7 +9,7 @@ export const translations = {
     heroLine1: 'Learn. Grow. Succeed',
     heroLine2: 'With Nextearn',
     heroSubtitle:
-      'Explore easy-to-follow learning resources and upgrade your skills step by step, anytime, anywhere.',
+      'Buy a machine starting from ৳600 and earn ৳75 daily\nProducts available up to ৳50,000\nProfit starts within 4 days\nNextearn is a long-term platform operating sustainably in the market',
     features: {
       paths: 'Structured\nLearning Paths',
       videos: 'Step-by-Step\nVideo Lessons',
@@ -49,7 +49,7 @@ export const translations = {
       certificatesTitle: 'Certificates & Skill Growth',
       certificatesSubtitle: 'Track completed milestones and unlock verified Nextearn certificates.',
       supportTitle: 'Customer Service',
-      supportSubtitle: 'Our support team responds within minutes. Send a quick inquiry below.',
+      supportSubtitle: 'Contact our 24/7 Telegram support team at @nextearnsupport24_7hours or send a message below.',
       supportPlaceholder: 'Describe your question or issue...',
       supportSend: 'Send Message',
       supportSent: 'Message received. A Nextearn specialist will reply shortly.',
@@ -84,7 +84,7 @@ export const translations = {
     heroLine1: 'শিখুন। এগিয়ে যান। সফল হোন',
     heroLine2: 'Nextearn-এর সাথে',
     heroSubtitle:
-      'সহজবোধ্য লার্নিং রিসোর্সগুলো দেখুন এবং ধাপে ধাপে আপনার দক্ষতা বাড়ান—যেকোনো সময়, যেকোনো জায়গা থেকে।',
+      'সর্বনিম্ন ৬০০ টাকার মেসিন কিনুন এবং প্রতিদিন ৳৭৫ টাকা ইনকাম হবে\nসর্বোচ্চ ৫০০০০ টাকার প্রোডাক্ট রয়েছে\n৪ দিনের ভিতর প্রফিট শুরু হবে\nnextearn প্লাটফ্রিম দীর্ঘমেয়াদী এবং এটি দীর্ঘদিন মার্কেটে কার্যক্রম চালিয়ে যাবে',
     features: {
       paths: 'সুসংগঠিত\nলার্নিং পাথ',
       videos: 'ধাপে ধাপে\nভিডিও লেসন',
@@ -124,7 +124,7 @@ export const translations = {
       certificatesTitle: 'সার্টিফিকেট ও দক্ষতা উন্নয়ন',
       certificatesSubtitle: 'আপনার অগ্রগতি ট্র্যাক করুন এবং ভেরিফাইড সার্টিফিকেট আনলক করুন।',
       supportTitle: 'কাস্টমার সার্ভিস',
-      supportSubtitle: 'আমাদের সাপোর্ট টিম দ্রুত উত্তর দেয়। নিচে আপনার প্রশ্ন লিখুন।',
+      supportSubtitle: '২৪/৭ টেলিগ্রাম সাপোর্ট @nextearnsupport24_7hours-এ যোগাযোগ করুন অথবা নিচে বার্তা পাঠান।',
       supportPlaceholder: 'আপনার প্রশ্ন বা সমস্যার কথা লিখুন...',
       supportSend: 'বার্তা পাঠান',
       supportSent: 'আপনার বার্তা পাওয়া গেছে। একজন প্রতিনিধি শীঘ্রই উত্তর দেবেন।',

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ChevronRight, Building2 } from 'lucide-react';
+import { ChevronRight, Building2, UserPlus } from 'lucide-react';
 import { Language, translations } from '../translations';
 import {
   GradCapIcon,
@@ -85,6 +85,18 @@ export function LearningPage({ lang, onOpenModal }: LearningPageProps) {
             </div>
           )}
 
+          {/* Sky-blue (Akashi) Sign Up Icon CTA in the middle of the banner */}
+          <a
+            href="https://nextearn.click/register?inviteCode=662849018"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={lang === 'bn' ? 'সাইন আপ করুন' : 'Sign Up'}
+            className="absolute left-1/2 top-1/2 z-20 -translate-x-1/2 -translate-y-1/2 inline-flex items-center gap-2 rounded-full border border-sky-200/80 bg-gradient-to-r from-[#38bdf8] via-[#0ea5e9] to-[#0284c7] px-5 py-2.5 text-sm font-bold text-white shadow-[0_0_26px_rgba(56,189,248,0.6),0_10px_24px_rgba(0,0,0,0.45)] transition-transform duration-200 hover:scale-105 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-300 whitespace-nowrap"
+          >
+            <UserPlus className="h-5 w-5 shrink-0" />
+            <span>{lang === 'bn' ? 'সাইন আপ' : 'Sign Up'}</span>
+          </a>
+
           {/* Seamless dark emerald fade at the bottom of the building banner */}
           <div
             aria-hidden="true"
@@ -111,7 +123,7 @@ export function LearningPage({ lang, onOpenModal }: LearningPageProps) {
             {t.heroLine1}
             <span className="block text-[#1ee37c]">{t.heroLine2}</span>
           </h1>
-          <p className="mx-auto mt-3 max-w-md sm:max-w-lg text-[13.5px] sm:text-[15px] leading-relaxed text-emerald-50/80">
+          <p className="mx-auto mt-3 max-w-md sm:max-w-lg whitespace-pre-line text-[13.5px] sm:text-[15px] leading-relaxed text-emerald-50/85">
             {t.heroSubtitle}
           </p>
         </div>
@@ -198,17 +210,16 @@ export function LearningPage({ lang, onOpenModal }: LearningPageProps) {
                 </p>
               </div>
             </div>
-            <button
-              type="button"
-              onClick={(e) => {
-                e.stopPropagation();
-                onOpenModal('telegram');
-              }}
+            <a
+              href="https://t.me/+yzQsUnEiVFsyNWJl"
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={(e) => e.stopPropagation()}
               className="cta-emerald-pill inline-flex min-h-[38px] shrink-0 items-center gap-1 rounded-full px-3.5 sm:px-4 py-2 text-xs sm:text-[13px] font-bold text-white whitespace-nowrap transition-transform active:scale-95 cursor-pointer"
             >
               <span>{t.cards.telegramCta}</span>
               <ChevronRight className="h-4 w-4 stroke-[2.5]" />
-            </button>
+            </a>
           </div>
 
           {/* Card 3: Official Channel */}
@@ -237,17 +248,16 @@ export function LearningPage({ lang, onOpenModal }: LearningPageProps) {
                 </p>
               </div>
             </div>
-            <button
-              type="button"
-              onClick={(e) => {
-                e.stopPropagation();
-                onOpenModal('youtube');
-              }}
+            <a
+              href="https://t.me/nextearn_official_channel"
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={(e) => e.stopPropagation()}
               className="cta-emerald-pill inline-flex min-h-[38px] shrink-0 items-center gap-1 rounded-full px-3.5 sm:px-4 py-2 text-xs sm:text-[13px] font-bold text-white whitespace-nowrap transition-transform active:scale-95 cursor-pointer"
             >
               <span>{t.cards.channelCta}</span>
               <ChevronRight className="h-4 w-4 stroke-[2.5]" />
-            </button>
+            </a>
           </div>
         </section>
       </div>
