@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', 'Hind Siliguri', system-ui, -apple-system, sans-serif;
+  }
+
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #021b11;
+    color: #ffffff;
+    overflow-x: hidden;
+  }
+}
+
+.nextearn-bg {
+  background:
+    radial-gradient(ellipse 90% 45% at 50% 42%, rgba(16, 185, 129, 0.16) 0%, rgba(6, 78, 59, 0.22) 45%, transparent 78%),
+    radial-gradient(ellipse 65% 40% at 85% 65%, rgba(16, 185, 129, 0.1) 0%, transparent 70%),
+    linear-gradient(180deg, #021a10 0%, #032919 36%, #042b1a 68%, #021a10 100%);
+}
+
+.nextearn-card {
+  background: linear-gradient(180deg, rgba(12, 62, 41, 0.68) 0%, rgba(6, 40, 26, 0.78) 100%);
+  border: 1px solid rgba(34, 197, 94, 0.18);
+  box-shadow:
+    inset 0 1px 0 rgba(167, 243, 208, 0.08),
+    0 12px 30px -12px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(12px);
+}
+
+.nextearn-card-interactive {
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), border-color 180ms ease, background 180ms ease;
+}
+
+.nextearn-card-interactive:hover {
+  border-color: rgba(30, 227, 124, 0.38);
+  background: linear-gradient(180deg, rgba(16, 76, 50, 0.76) 0%, rgba(8, 50, 32, 0.84) 100%);
+}
+
+.nextearn-card-interactive:active {
+  transform: scale(0.99);
+}
+
+.icon-emerald-orb {
+  background: radial-gradient(circle at 30% 25%, rgba(30, 227, 124, 0.28) 0%, rgba(6, 62, 39, 0.92) 72%);
+  border: 1px solid rgba(52, 211, 153, 0.28);
+  box-shadow:
+    0 0 22px rgba(16, 185, 129, 0.24),
+    inset 0 1px 1px rgba(167, 243, 208, 0.2);
+}
+
+.cta-emerald-pill {
+  background: linear-gradient(90deg, #19e67b 0%, #0dc666 100%);
+  box-shadow: 0 6px 18px rgba(16, 216, 108, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+
+.cta-emerald-pill:hover {
+  background: linear-gradient(90deg, #24f085 0%, #10d26e 100%);
+}
+
+.telegram-orb {
+  background: radial-gradient(circle at 30% 25%, #5fd0ff 0%, #1d9bf0 55%, #0284c7 100%);
+  box-shadow: 0 0 22px rgba(29, 155, 240, 0.35), inset 0 1px 2px rgba(255, 255, 255, 0.45);
+}
+
+.youtube-orb {
+  background: radial-gradient(circle at 30% 25%, #ff4d4d 0%, #ef1212 58%, #b90000 100%);
+  box-shadow: 0 0 22px rgba(239, 18, 18, 0.35), inset 0 1px 2px rgba(255, 255, 255, 0.35);
+}

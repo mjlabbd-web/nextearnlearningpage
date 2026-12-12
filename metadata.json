@@ -1,0 +1,6 @@
+{
+  "name": "Nextearn",
+  "description": "Nextearn Learning & Investment Platform — Invest Today, Grow Tomorrow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
